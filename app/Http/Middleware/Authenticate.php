@@ -12,6 +12,12 @@ class Authenticate extends Middleware
      */
     protected function redirectTo(Request $request): ?string
     {
+        // Para rutas API, retornar null (no redirigir, solo JSON)
+        if ($request->is('api/*')) {
+            return null;
+        }
+
+        // Solo para rutas web redirigir al login
         return $request->expectsJson() ? null : route('login');
     }
 }

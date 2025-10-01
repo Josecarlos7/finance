@@ -40,11 +40,11 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
-        
+
         'api' => [
-        'driver' => 'jwt', // ← CAMBIAR de 'sanctum' a 'jwt'
-        'provider' => 'users',
-    ],
+            'driver' => 'jwt', // ← 'jwt'
+            'provider' => 'users',
+        ],
     ],
 
     /*
