@@ -14,7 +14,7 @@ return [
     */
 
     'defaults' => [
-        'guard' => 'web',
+        'guard' => 'api',
         'passwords' => 'users',
     ],
 
@@ -40,6 +40,11 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+        
+        'api' => [
+        'driver' => 'jwt', // ← CAMBIAR de 'sanctum' a 'jwt'
+        'provider' => 'users',
+    ],
     ],
 
     /*
