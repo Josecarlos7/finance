@@ -1,0 +1,577 @@
+{
+	"info": {
+		"_postman_id": "2754e639-cbe1-4d64-a90c-35f1de266242",
+		"name": "finance",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29434441",
+		"_collection_link": "https://cloudy-shuttle-677754.postman.co/workspace/SEGUROS-WORKSPACE~e05f53d0-433d-42e1-8a79-9648b6968c40/collection/29434441-2754e639-cbe1-4d64-a90c-35f1de266242?action=share&source=collection_link&creator=29434441"
+	},
+	"item": [
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "index",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "store",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"NOM_USU\": \"Gabriel\",\r\n    \"PAT_USU\": \"Davalos\",\r\n    \"MAT_USU\": \"Lopez\",\r\n    \"USU_USU\": \"gabriel\",\r\n    \"password\": \"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/store",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"store"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "show",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_USU\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/show",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"show"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_USU\": 6,\r\n    \"NOM_USU\": \"Armando\",\r\n    \"PAT_USU\": \"Perez\",\r\n    \"MAT_USU\": \"Lopez\",\r\n    \"USU_USU\": \"armando\",\r\n    \"password\": \"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/update",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_USU\": 6\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/delete",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"delete"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "gasto",
+			"item": [
+				{
+					"name": "index",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/gasto",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"gasto"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "store",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"MON_GST\": 10,\r\n    \"CPT_GST\": \"Ejemplo 10\",\r\n    \"FEC_GST\": null,\r\n    \"ID_TG\": null\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/gasto/store",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"gasto",
+								"store"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "show",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_GST\": 1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/gasto/show",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"gasto",
+								"show"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_USU\": 6,\r\n    \"NOM_USU\": \"Armando\",\r\n    \"PAT_USU\": \"Perez\",\r\n    \"MAT_USU\": \"Lopez\",\r\n    \"USU_USU\": \"armando\",\r\n    \"password\": \"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/update",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"ID_USU\": 6\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/users/delete",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"users",
+								"delete"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "login",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Verificar que el login fue exitoso y guardar token\r",
+							"if (pm.response.code === 200) {\r",
+							"    const response = pm.response.json();\r",
+							"    \r",
+							"    // Guardar el token en variable de colección\r",
+							"    pm.collectionVariables.set(\"token\", response.token);\r",
+							"    pm.collectionVariables.set(\"user_id\", response.user.ID_USU);\r",
+							"    pm.collectionVariables.set(\"user_email\", response.user.USU_USU);\r",
+							"    \r",
+							"    console.log(\"✅ Login exitoso\");\r",
+							"    console.log(\"Token guardado:\", response.token);\r",
+							"    console.log(\"User:\", response.user.USU_USU);\r",
+							"    console.log(\"Expira en:\", response.expires_in, \"segundos\");\r",
+							"    \r",
+							"    // Tests automáticos\r",
+							"    pm.test(\"Login exitoso\", function() {\r",
+							"        pm.expect(response.success).to.be.true;\r",
+							"        pm.expect(response.token).to.not.be.undefined;\r",
+							"        pm.expect(response.token_type).to.eql(\"bearer\");\r",
+							"    });\r",
+							"    \r",
+							"    pm.test(\"Token válido\", function() {\r",
+							"        pm.expect(response.token).to.include(\"eyJ\");\r",
+							"    });\r",
+							"} else {\r",
+							"    console.log(\"❌ Error en login:\", pm.response.text());\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"USU_USU\": \"juan\",\r\n    \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/login",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "logout",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"// Verificar que el login fue exitoso y guardar token\r",
+							"if (pm.response.code === 200) {\r",
+							"    const response = pm.response.json();\r",
+							"    \r",
+							"    // Guardar el token en variable de colección\r",
+							"    pm.collectionVariables.set(\"token\", response.token);\r",
+							"    pm.collectionVariables.set(\"user_id\", response.user.ID_USU);\r",
+							"    pm.collectionVariables.set(\"user_email\", response.user.USU_USU);\r",
+							"    \r",
+							"    console.log(\"✅ Login exitoso\");\r",
+							"    console.log(\"Token guardado:\", response.token);\r",
+							"    console.log(\"User:\", response.user.USU_USU);\r",
+							"    console.log(\"Expira en:\", response.expires_in, \"segundos\");\r",
+							"    \r",
+							"    // Tests automáticos\r",
+							"    pm.test(\"Login exitoso\", function() {\r",
+							"        pm.expect(response.success).to.be.true;\r",
+							"        pm.expect(response.token).to.not.be.undefined;\r",
+							"        pm.expect(response.token_type).to.eql(\"bearer\");\r",
+							"    });\r",
+							"    \r",
+							"    pm.test(\"Token válido\", function() {\r",
+							"        pm.expect(response.token).to.include(\"eyJ\");\r",
+							"    });\r",
+							"} else {\r",
+							"    console.log(\"❌ Error en login:\", pm.response.text());\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/logout",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"logout"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": ""
+		},
+		{
+			"key": "token",
+			"value": ""
+		},
+		{
+			"key": "user_id",
+			"value": ""
+		},
+		{
+			"key": "user_email",
+			"value": ""
+		}
+	]
+}

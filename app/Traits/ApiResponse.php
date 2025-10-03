@@ -7,25 +7,25 @@ trait ApiResponse
     /**
      * Respuesta de éxito
      */
-    protected function successResponse($data = null, $message = null, $code = 200)
+    protected function successResponse($data = null, $message = null)
     {
         return response()->json([
             'success' => true,
             'data' => $data,
             'message' => $message,
-        ], $code);
+        ], 200);
     }
 
     /**
      * Respuesta de error
      */
-    protected function errorResponse($message = null, $code = 500, $errors = null)
+    protected function errorResponse($message = null, $errors = null)
     {
         return response()->json([
             'success' => false,
             'message' => $message,
             'errors' => $errors,
-        ], $code);
+        ], 500);
     }
 
     /**

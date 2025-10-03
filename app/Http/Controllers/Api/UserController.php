@@ -24,10 +24,10 @@ class UserController extends Controller
             return $this->errorResponse('El nombre de usuario ya existe');
         }
         $user = new User();
-        $user->NOM_USU = $request->nom_usu;
-        $user->PAT_USU = $request->pat_usu;
-        $user->MAT_USU = $request->mat_usu;
-        $user->USU_USU = $request->usu_usu;
+        $user->NOM_USU = $request->NOM_USU;
+        $user->PAT_USU = $request->PAT_USU;
+        $user->MAT_USU = $request->MAT_USU;
+        $user->USU_USU = $request->USU_USU;
         $user->password = Hash::make($request->password);
         $user->save();
         return $this->successResponse($user, 'Usuario creado exitosamente', 201);
@@ -35,7 +35,7 @@ class UserController extends Controller
 
     public function show(Request $request)
     {
-        $user = User::find($request->id_usu);
+        $user = User::find($request->ID_USU);
         if (!$user) {
             return $this->errorResponse('Usuario no encontrado');
         }
@@ -44,11 +44,28 @@ class UserController extends Controller
 
     public function update(Request $request)
     {
-        //
+        $user = User::find($request->ID_USU);
+        if (!$user) {
+            return $this->errorResponse('Usuario no encontrado');
+        }
+        $user->NOM_USU = $request->NOM_USU;
+        $user->PAT_USU = $request->PAT_USU;
+        $user->MAT_USU = $request->MAT_USU;
+        $user->USU_USU = $request->USU_USU;
+        if ($request->password) {
+            $user->password = Hash::make($request->password);
+        }
+        $user->save();
+        return $this->successResponse($user, 'Usuario actualizado exitosamente');
     }
 
-    public function destroy(Request $request)
+    public function delete(Request $request)
     {
-        //
+        $user = User::find($request->ID_USU);
+        if (!$user) {
+            return $this->errorResponse('Usuario no encontrado');
+        }
+        $user->delete();
+        return $this->successResponse(null, 'Usuario eliminado exitosamente');
     }
 }
